@@ -348,14 +348,36 @@
     const faqWrap = document.getElementById('cd-faq-accordion');
     if (faqWrap && course.faqs) {
       faqWrap.innerHTML = course.faqs.map((f, i) => `
-        <div class="ecdl-accordion-item ${i === 0 ? 'is-open' : ''}">
-          <button type="button" class="ecdl-accordion-header" aria-expanded="${i === 0 ? 'true' : 'false'}">
-            <span>${escapeHtml(f.q)}</span>
-            <svg class="ecdl-accordion-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        <div class="ecdl-accordion__item ${i === 0 ? 'is-open' : ''}">
+          <button
+            type="button"
+            class="ecdl-accordion__trigger"
+            id="cd-faq-trigger-${i}"
+            aria-expanded="${i === 0 ? 'true' : 'false'}"
+            aria-controls="cd-faq-panel-${i}"
+          >
+            <span class="ecdl-accordion__question">${escapeHtml(f.q)}</span>
+            <span class="ecdl-accordion__icon-wrap" aria-hidden="true">
+              <svg class="ecdl-accordion__icon ecdl-accordion__icon--plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <svg class="ecdl-accordion__icon ecdl-accordion__icon--minus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </span>
           </button>
-          <div class="ecdl-accordion-panel" style="${i === 0 ? 'max-height: 500px;' : 'max-height: 0;'}">
-            <div class="ecdl-accordion-content">
-              <p>${escapeHtml(f.a)}</p>
+          <div
+            class="ecdl-accordion__panel"
+            id="cd-faq-panel-${i}"
+            role="region"
+            aria-labelledby="cd-faq-trigger-${i}"
+            ${i === 0 ? '' : 'hidden'}
+          >
+            <div class="ecdl-accordion__panel-inner">
+              <div class="ecdl-accordion__answer">
+                <p>${escapeHtml(f.a)}</p>
+              </div>
             </div>
           </div>
         </div>
@@ -511,6 +533,29 @@
         const isOpen = card.classList.contains('is-open');
         card.classList.toggle('is-open', !isOpen);
         header.setAttribute('aria-expanded', !isOpen);
+        return;
+      }
+
+      // 2b. FAQ Accordion Toggle
+      const faqTrigger = e.target.closest('#cd-faq-accordion .ecdl-accordion__trigger');
+      if (faqTrigger) {
+        const item = faqTrigger.closest('.ecdl-accordion__item');
+        const panelId = faqTrigger.getAttribute('aria-controls');
+        const panel = panelId ? document.getElementById(panelId) : null;
+        if (item && panel) {
+          const isOpen = faqTrigger.getAttribute('aria-expanded') === 'true';
+          faqTrigger.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+          if (!isOpen) {
+            panel.hidden = false;
+            requestAnimationFrame(() => item.classList.add('is-open'));
+          } else {
+            item.classList.remove('is-open');
+            const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            setTimeout(() => {
+              if (!item.classList.contains('is-open')) panel.hidden = true;
+            }, reduced ? 0 : 220);
+          }
+        }
         return;
       }
 
