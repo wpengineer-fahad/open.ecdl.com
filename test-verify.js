@@ -1090,7 +1090,7 @@ try {
   // S. contact.html Check
   const contactHtml = fs.readFileSync(path.join(__dirname, 'contact.html'), 'utf8');
   const contactElements = [
-    { name: 'Campus Physical Address', ok: contactHtml.includes('House 18, Road 24, Block K, Banani') },
+    { name: 'Campus Physical Address', ok: contactHtml.includes('Ranks Business Center (Level 4), Ka-218/1, Pragati Sarani, Dhaka-1229, Bangladesh') },
     { name: 'Direct Hotlines & Email', ok: contactHtml.includes('+8801767804408') && contactHtml.includes('training@ecdl.com.bd') && contactHtml.includes('corporate@ecdl.com.bd') },
     { name: 'Interactive Enquiry Form', ok: contactHtml.includes('id="corporateContactForm"') },
     { name: 'Form Inputs (Name, Email, Phone, Org, InqType, Message, Consent)', ok: contactHtml.includes('id="contactName"') && contactHtml.includes('id="contactEmail"') && contactHtml.includes('id="contactPhone"') && contactHtml.includes('id="contactOrg"') && contactHtml.includes('id="contactInquiryType"') && contactHtml.includes('id="contactMessage"') && contactHtml.includes('id="contactConsent"') },

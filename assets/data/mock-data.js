@@ -19,8 +19,15 @@ const OpenECDLMockData = {
       phone: '+8801767804408',
       phoneFormatted: '+880 1767-804408',
       email: 'training@ecdl.com.bd',
+      officeName: 'Ranks Business Center',
+      floor: 'Level 4',
+      street: 'Ka-218/1, Pragati Sarani',
+      city: 'Dhaka',
+      postalCode: '1229',
+      country: 'Bangladesh',
       location: 'Dhaka, Bangladesh',
-      fullAddress: 'House 25, Road 04, Block F, Banani, Dhaka-1213, Bangladesh'
+      fullAddress: 'Ranks Business Center (Level 4), Ka-218/1, Pragati Sarani, Dhaka-1229, Bangladesh',
+      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Ranks+Business+Center%2C+Ka-218%2F1%2C+Pragati+Sarani%2C+Dhaka-1229%2C+Bangladesh'
     },
     socials: [
       { name: 'Facebook', url: 'https://www.facebook.com/ecdl.com.bd', handle: '@ecdl.com.bd' },
@@ -4811,7 +4818,7 @@ const OpenECDLMockData = {
     tin: '481920412849',
     bin: '002391048-0101',
     companyLegalName: 'Enroute Center for Development Ltd.',
-    registeredAddress: 'House 25, Road 04, Block F, Banani, Dhaka-1213, Bangladesh',
+    registeredAddress: 'Ranks Business Center (Level 4), Ka-218/1, Pragati Sarani, Dhaka-1229, Bangladesh',
     contactBilling: {
       phone: '+880 1767-804408',
       email: 'billing@ecdl.com.bd',
@@ -11336,7 +11343,7 @@ const OpenECDLMockData = {
     // 10. Operations Settings & Venue Facilities
     settings: {
       organizationName: 'Enroute Center for Development Ltd. (Open ECDL)',
-      registeredAddress: 'House 25, Road 04, Block F, Banani, Dhaka-1213, Bangladesh',
+      registeredAddress: 'Ranks Business Center (Level 4), Ka-218/1, Pragati Sarani, Dhaka-1229, Bangladesh',
       supportHotline: '+880 9678-221144',
       operationsEmail: 'operations@open.ecdl.com.bd',
       qualityEmail: 'quality.assurance@open.ecdl.com.bd',

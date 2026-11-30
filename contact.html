@@ -286,14 +286,14 @@
                   <i data-lucide="building" class="w-5 h-5"></i>
                 </div>
                 <div>
-                  <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">Executive Campus</span>
-                  <h3 class="font-display text-base font-bold text-ecdl-dark">Banani Learning Center</h3>
+                  <span class="text-xs font-bold text-neutral-400 uppercase tracking-wider">Official Office</span>
+                  <h3 class="font-display text-base font-bold text-ecdl-dark">ECDL Corporate Office</h3>
                 </div>
               </div>
 
               <p class="text-xs text-neutral-600 leading-relaxed">
-                <strong>House 18, Road 24, Block K, Banani, Dhaka-1213, Bangladesh</strong><br />
-                <span class="text-neutral-500 mt-1 block">Adjacent to Banani 11 Bridge, off Kamal Ataturk Avenue, with on-site delegate parking.</span>
+                <strong data-ecdl-office-address="full">Ranks Business Center (Level 4), Ka-218/1, Pragati Sarani, Dhaka-1229, Bangladesh</strong><br />
+                <span class="text-neutral-500 mt-1 block">Pragati Sarani Corporate Office, Dhaka, with visitor and corporate advisory support.</span>
               </p>
 
               <div class="pt-3 border-t border-neutral-100 flex items-center gap-4 text-xs font-semibold text-neutral-500">
@@ -352,8 +352,8 @@
           <!-- Interactive Location Map Card -->
           <div class="bg-neutral-900 text-white p-6 sm:p-8 rounded-2xl shadow-md space-y-4">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-bold text-ecdl-yellow uppercase tracking-wider">Campus Navigation</span>
-              <span class="text-xs px-2 py-0.5 rounded bg-white/10 text-neutral-300 font-sans">23.7925° N, 90.4078° E</span>
+              <span class="text-xs font-bold text-ecdl-yellow uppercase tracking-wider">Office Navigation</span>
+              <span class="text-xs px-2 py-0.5 rounded bg-white/10 text-neutral-300 font-sans">Dhaka-1229, Bangladesh</span>
             </div>
 
             <div class="relative h-44 rounded-xl overflow-hidden bg-neutral-800 border border-white/10 flex items-center justify-center text-center p-4">
@@ -364,20 +364,21 @@
                 <div class="w-10 h-10 rounded-full bg-ecdl-green text-white flex items-center justify-center mx-auto shadow-lg animate-bounce">
                   <i data-lucide="map-pin" class="w-5 h-5"></i>
                 </div>
-                <div class="font-display text-xs font-bold text-white">House 18, Road 24, Block K, Banani</div>
-                <div class="text-xs text-neutral-400">Dhaka-1213, Bangladesh</div>
+                <div class="font-display text-xs font-bold text-white" data-ecdl-office-address="street">Ranks Business Center (Level 4), Ka-218/1, Pragati Sarani</div>
+                <div class="text-xs text-neutral-400" data-ecdl-office-address="city-postal">Dhaka-1229, Bangladesh</div>
               </div>
             </div>
 
             <div class="flex items-center justify-between pt-2 text-xs">
-              <span class="text-neutral-400">Banani 11 Bridge Access</span>
+              <span class="text-neutral-400">Pragati Sarani, Dhaka-1229</span>
               <a 
-                href="https://maps.google.com/?q=House+18+Road+24+Block+K+Banani+Dhaka" 
+                href="https://www.google.com/maps/search/?api=1&query=Ranks+Business+Center%2C+Ka-218%2F1%2C+Pragati+Sarani%2C+Dhaka-1229%2C+Bangladesh" 
+                data-ecdl-office-map-link="true"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 class="inline-flex items-center gap-1.5 text-ecdl-yellow font-bold hover:underline"
               >
-                <span>Open in Google Maps</span>
+                <span>Get Directions</span>
                 <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
               </a>
             </div>
@@ -673,7 +674,7 @@
             </a>
             <div class="flex items-start gap-2.5 text-white/85">
               <i data-lucide="map-pin" class="w-4 h-4 text-[#C9A227] shrink-0 mt-0.5"></i>
-              <span>House 18, Road 24, Block K, Banani, Dhaka-1213, Bangladesh</span>
+              <span data-ecdl-office-address="full">Ranks Business Center (Level 4), Ka-218/1, Pragati Sarani, Dhaka-1229, Bangladesh</span>
             </div>
           </div>
         </div>
@@ -750,5 +751,6 @@
   </script>
   <script src="/assets/js/seo-schema.js"></script>
   <script src="/assets/js/routes.js"></script>
+  <script src="/assets/js/company-contact.js"></script>
 </body>
 </html>

@@ -25,19 +25,22 @@
   const SITE_ORIGIN = 'https://open.ecdl.com.bd';
   const DEFAULT_OG_IMAGE = 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80';
 
+  const companyContact = (mockData.company && mockData.company.contact) || (typeof root !== 'undefined' && root.OpenECDLCompanyContact) || {};
   const PROVIDER_IDENTITY = {
     '@type': 'Organization',
     '@id': SITE_ORIGIN + '/#organization',
     name: 'Enroute Center for Development Ltd. (ECDL)',
     alternateName: 'Open ECDL',
     url: SITE_ORIGIN,
-    email: 'training@ecdl.com.bd',
-    telephone: '+8801767804408',
+    email: companyContact.email || 'training@ecdl.com.bd',
+    telephone: companyContact.phone || '+8801767804408',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'House 25, Road 04, Block F, Banani',
-      addressLocality: 'Dhaka',
-      postalCode: '1213',
+      streetAddress: companyContact.officeName && companyContact.floor && companyContact.street
+        ? `${companyContact.officeName} (${companyContact.floor}), ${companyContact.street}`
+        : 'Ranks Business Center (Level 4), Ka-218/1, Pragati Sarani',
+      addressLocality: companyContact.city || 'Dhaka',
+      postalCode: companyContact.postalCode || '1229',
       addressCountry: 'BD'
     }
   };
@@ -165,8 +168,8 @@
       wpMapping: 'archive-post.php'
     },
     '/contact': {
-      title: 'Contact ECDL — Banani Executive Campus, Dhaka',
-      description: 'Reach Open ECDL admissions, corporate training advisory, and campus support at House 25, Road 04, Block F, Banani, Dhaka.',
+      title: 'Contact ECDL — Ranks Business Center, Pragati Sarani, Dhaka',
+      description: 'Reach Open ECDL admissions, corporate training advisory, and office support at Ranks Business Center (Level 4), Ka-218/1, Pragati Sarani, Dhaka-1229, Bangladesh.',
       canonical: SITE_ORIGIN + '/contact',
       ogType: 'website',
       robots: 'index, follow',
