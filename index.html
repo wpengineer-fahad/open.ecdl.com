@@ -1217,6 +1217,7 @@
   <!-- ========================================================= -->
   <!-- APPLICATION JAVASCRIPT                                    -->
   <!-- ========================================================= -->
+  <script src="/assets/data/mock-data.js"></script>
   <script>
     // Safe icon fallback if CDN is unavailable
     if (typeof window.lucide === "undefined") {
@@ -1224,142 +1225,110 @@
     }
 
     /* ============================================================
-     * 1. AUTHENTIC ECDL DATA STORE (VAT-INCLUSIVE PRICING)
+     * 1. AUTHENTIC ECDL DATA STORE (SYNCED WITH OpenECDLMockData)
      * ============================================================ */
-    const COURSES = [
+    const FEATURED_COURSE_CONFIG = [
       {
         id: "effective-sales",
-        slug: "effective-sales-management",
-        title: "Effective Sales Management: Achieve Big Sales Targets",
-        category: "Marketing & Sales",
-        facilitator: "Tarikul Kamrul",
-        duration: "Full-Day Intensive · 8 Hours",
-        format: "In-Person (Dhaka) & Live Online",
-        priceInclVat: 3500,
+        storeSlug: "effective-sales-management",
+        canonicalPath: "/courses/effective-sales-management",
         vatRate: 0.15,
-        badge: "Bestseller",
-        badgeTone: "yellow",
         rating: "4.9",
         enrolled: "1,420+",
-        summary: "Equip sales leaders and account managers with repeatable territory planning, pipeline velocity metrics, and closing frameworks built specifically for Bangladesh’s competitive B2B and FMCG markets.",
-        modules: [
-          "Annual & quarterly target breakdown into daily sales KPIs",
-          "Key Account Management (KAM) & high-value consultative pitching",
-          "Handling price objections without eroding profit margins",
-          "Coaching field sales teams & running high-accountability review meetings"
-        ]
+        image: "/assets/images/hero-slide-2.jpg"
       },
       {
         id: "labour-act-2026",
-        slug: "bangladesh-labour-act-2006-amendment-2026",
-        title: "Bangladesh Labour Act 2006 and Its Amendment up to 2026",
-        category: "Compliance Management",
-        facilitator: "Jafrul Hasan Sharif",
-        duration: "2-Day Executive Workshop · 12 Hours",
-        format: "In-Person (Gulshan) & Live Online",
-        priceInclVat: 5000,
+        storeSlug: "bangladesh-labour-act-2006-amendment-2026",
+        canonicalPath: "/courses/bangladesh-labour-act-2026",
         vatRate: 0.15,
-        badge: "2026 Updated",
-        badgeTone: "orange",
         rating: "5.0",
         enrolled: "2,850+",
-        summary: "Comprehensive legal walkthrough of the Bangladesh Labour Act 2006 including all statutory updates and amendments up to 2026—vital for HR leaders, compliance officers, and factory management.",
-        modules: [
-          "Key statutory changes & compliance requirements up to 2026",
-          "Appointment letters, service books, leave encashment & maternity benefits",
-          "Lawful disciplinary inquiry, show-cause notices & misconduct procedures",
-          "Gratuity, provident fund, retrenchment & final settlement calculations"
-        ]
+        image: "/assets/images/training-facilitator-workshop.jpg"
       },
       {
         id: "priorities-productivity",
-        slug: "managing-priorities-and-productivity",
-        title: "Managing Priorities & Productivity",
-        category: "Personal Development Skills",
-        facilitator: "ECDL Executive Faculty",
-        duration: "Full-Day Workshop · 7 Hours",
-        format: "In-Person & Live Online",
-        priceInclVat: 3500,
+        storeSlug: "managing-priorities-and-productivity",
+        canonicalPath: "/courses/managing-priorities-productivity",
         vatRate: 0.15,
-        badge: "High Demand",
-        badgeTone: "green",
         rating: "4.8",
         enrolled: "1,910+",
-        summary: "Eliminate workplace burnout and firefighting. Learn practical prioritization frameworks, executive delegation systems, and deep-work rituals for high-output managers.",
-        modules: [
-          "Eisenhower Impact Matrix & 80/20 high-leverage task audits",
-          "Running crisp 30-minute meetings with clear action ownership",
-          "Managing competing upward requests from senior stakeholders",
-          "Building sustainable weekly planning & focus routines"
-        ]
+        image: "/assets/images/ecdl-campus-banani.jpg"
       },
       {
         id: "strategic-hrm",
-        slug: "strategic-hrbp-executive-masterclass",
-        title: "Strategic Human Resource Management",
-        category: "Human Resource",
-        facilitator: "Senior HR Faculty, ECDL",
-        duration: "Full-Day Masterclass · 8 Hours",
-        format: "In-Person (Dhaka) & Live Online",
-        priceInclVat: 3500,
+        storeSlug: "strategic-hrbp-executive-masterclass",
+        canonicalPath: "/courses/strategic-hrbp-executive-masterclass",
         vatRate: 0.15,
-        badge: "Executive Track",
-        badgeTone: "dark",
         rating: "4.9",
         enrolled: "1,180+",
-        summary: "Transition HR from administrative support to a measurable business partner. Align workforce planning, KPI scorecards, and retention strategies directly to company profitability.",
-        modules: [
-          "Connecting HR strategy with organizational P&L and growth goals",
-          "Competency-based hiring, onboarding & succession pipelines",
-          "Balanced Scorecard KPIs & fair performance appraisal calibration",
-          "Compensation benchmarking & retaining top performers"
-        ]
+        image: "/assets/images/hero-slide-1.jpg"
       },
       {
         id: "vat-sd-law-2012",
-        slug: "corporate-vat-tax-management-act-2012",
-        title: "Practical Training on VAT & SD Law 2012",
-        category: "Finance & Accounts",
-        facilitator: "FCA & NBR Enlisted VAT Consultant",
-        duration: "Full-Day Practical Lab · 8 Hours",
-        format: "In-Person & Live Online",
-        priceInclVat: 3000,
+        storeSlug: "corporate-vat-tax-management-act-2012",
+        canonicalPath: "/courses/practical-vat-sd-law-2012",
         vatRate: 0.05,
-        badge: "NBR Practical",
-        badgeTone: "green",
         rating: "4.9",
         enrolled: "2,140+",
-        summary: "Hands-on operational workshop on VAT & Supplementary Duty Act 2012—covering Mushak-6.3 invoicing, VDS deductions, input tax credit rebates, and monthly Mushak-9.1 return preparation.",
-        modules: [
-          "Practical Mushak-6.1, 6.2, 6.3 & 6.6 documentation workflow",
-          "VAT Deducted at Source (VDS) rules, treasury challans & exemptions",
-          "Rebate eligibility conditions & common audit disallowance pitfalls",
-          "Step-by-step live walkthrough of online Mushak-9.1 filing"
-        ]
+        image: "/assets/images/corporate-strategy-team.jpg"
       },
       {
         id: "pmp-certification",
-        slug: "strategic-planning-balanced-scorecard",
-        title: "Project Management Professional (PMP)",
-        category: "Business & Management",
-        facilitator: "PMP Certified Lead Trainer",
-        duration: "35 Contact Hours · 5 Weekends",
-        format: "Hybrid Executive Cohort",
-        priceInclVat: 25000,
+        storeSlug: "project-management-professional-pmp",
+        canonicalPath: "/courses/project-management-professional-pmp",
         vatRate: 0.15,
-        badge: "Global Cert Prep",
-        badgeTone: "yellow",
         rating: "5.0",
         enrolled: "960+",
-        summary: "End-to-end 35 PDU preparation aligned with the latest PMI Exam Content Outline covering Predictive, Agile, and Hybrid delivery frameworks, plus mock exam coaching.",
-        modules: [
-          "People Domain: Leading cross-functional teams & conflict resolution",
-          "Process Domain: Scope, schedule, earned value cost & risk control",
-          "Agile & Hybrid lifecycles, Scrum artifacts & velocity planning",
-          "Full-length simulated PMP mock exams & PMI application review"
-        ]
+        image: "/assets/images/hero-slide-3.jpg"
       }
     ];
+
+    const COURSES = FEATURED_COURSE_CONFIG.map(function (cfg) {
+      const storeCourse = (window.OpenECDLMockData && typeof window.OpenECDLMockData.getCourseBySlug === "function")
+        ? window.OpenECDLMockData.getCourseBySlug(cfg.storeSlug)
+        : null;
+      if (storeCourse) {
+        return {
+          id: cfg.id,
+          slug: cfg.canonicalPath.replace(/^\/courses\//, ""),
+          canonicalPath: storeCourse.canonicalPath || cfg.canonicalPath,
+          title: storeCourse.title,
+          category: storeCourse.category,
+          facilitator: storeCourse.trainer ? storeCourse.trainer.name : "ECDL Executive Faculty",
+          duration: storeCourse.duration,
+          format: storeCourse.location || storeCourse.deliveryMode,
+          priceInclVat: storeCourse.priceNumber || 3500,
+          vatRate: cfg.vatRate,
+          badge: storeCourse.badge || "Featured",
+          badgeTone: storeCourse.badgeType || "green",
+          rating: cfg.rating,
+          enrolled: cfg.enrolled,
+          image: storeCourse.image || cfg.image,
+          summary: storeCourse.summary,
+          modules: (storeCourse.curriculum || []).map(function (m) { return m.title; })
+        };
+      }
+      return {
+        id: cfg.id,
+        slug: cfg.canonicalPath.replace(/^\/courses\//, ""),
+        canonicalPath: cfg.canonicalPath,
+        title: cfg.storeSlug,
+        category: "Executive Training",
+        facilitator: "ECDL Faculty",
+        duration: "Full-Day",
+        format: "In-Person & Live Online",
+        priceInclVat: 3500,
+        vatRate: cfg.vatRate,
+        badge: "Featured",
+        badgeTone: "green",
+        rating: cfg.rating,
+        enrolled: cfg.enrolled,
+        image: cfg.image,
+        summary: "",
+        modules: []
+      };
+    });
 
     const CATEGORIES = [
       { name: "Business & Management", slug: "business-management", count: 14, icon: "briefcase", desc: "PMP, operations, strategy & executive governance" },

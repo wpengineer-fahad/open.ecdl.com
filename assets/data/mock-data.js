@@ -538,30 +538,31 @@ const OpenECDLMockData = {
     // --- 2. Finance & Accounts (3 Courses) ---
     {
       id: 'crs-fa-vat-tax-2012',
-      title: 'Corporate VAT & Tax Management under Bangladesh VAT & SD Act 2012',
+      title: 'Practical Training on VAT & SD Law 2012',
       slug: 'corporate-vat-tax-management-act-2012',
+      canonicalPath: '/courses/practical-vat-sd-law-2012',
       category: 'Finance & Accounts',
       categorySlug: 'finance-accounts',
-      deliveryMode: 'Classroom',
+      deliveryMode: 'Blended',
       level: 'Mid-Level',
-      durationHours: 16,
-      duration: '16 Hours • 2 Full Days',
+      durationHours: 8,
+      duration: 'Full-Day Practical Lab · 8 Hours',
       priceType: 'paid',
-      priceNumber: 13500,
-      price: 'BDT 13,500',
-      priceVat: '+ 15% VAT',
+      priceNumber: 3000,
+      price: 'BDT 3,000',
+      priceVat: 'Incl. VAT',
       trainer: {
-        name: 'Nusrat Jahan, FCA',
-        title: 'Partner at Leading Audit Firm & Corporate Tax Advisor',
+        name: 'FCA & NBR Enlisted VAT Consultant',
+        title: 'Corporate VAT & Indirect Tax Specialist',
         avatar: '/assets/images/faculty-trainer-3.jpg'
       },
-      nextDate: 'Jan 09, 2027',
+      nextDate: 'Schedule to be announced',
       dateValue: '2027-01-09',
-      image: '/assets/images/hero-slide-2.jpg',
-      summary: 'Detailed practical training on withholding VAT (VDS), Mushak Form 6.3 generation, input tax credit eligibility, and online VAT return filing in Bangladesh.',
-      location: 'Banani Executive Campus, Dhaka',
+      image: '/assets/images/corporate-strategy-team.jpg',
+      summary: 'Hands-on operational workshop on VAT & Supplementary Duty Act 2012—covering Mushak-6.3 invoicing, VDS deductions, input tax credit rebates, and monthly Mushak-9.1 return preparation.',
+      location: 'In-Person & Live Online',
       language: 'Bilingual',
-      availability: 'Few Seats Left',
+      availability: 'Open for Registration',
       featured: true,
       badge: 'High Demand',
       badgeType: 'yellow'
@@ -690,65 +691,67 @@ const OpenECDLMockData = {
     },
     {
       id: 'crs-hr-hrbp-masterclass',
-      title: 'Strategic HR Business Partner (HRBP) Executive Masterclass',
+      title: 'Strategic Human Resource Management',
       slug: 'strategic-hrbp-executive-masterclass',
+      canonicalPath: '/courses/strategic-hrbp-executive-masterclass',
       category: 'Human Resource',
       categorySlug: 'human-resource',
-      deliveryMode: 'Classroom',
+      deliveryMode: 'Blended',
       level: 'Senior / Executive',
-      durationHours: 24,
-      duration: '24 Hours • 6 Sessions',
+      durationHours: 8,
+      duration: 'Full-Day Masterclass · 8 Hours',
       priceType: 'paid',
-      priceNumber: 22000,
-      price: 'BDT 22,000',
-      priceVat: '+ 15% VAT',
+      priceNumber: 3500,
+      price: 'BDT 3,500',
+      priceVat: 'Incl. VAT',
       trainer: {
-        name: 'Shamsun Nahar, SPHRi',
-        title: 'CHRO & Strategic HR Advisor',
+        name: 'Senior HR Faculty, ECDL',
+        title: 'Strategic HR & Organizational Development Faculty',
         avatar: '/assets/images/hero-slide-3.jpg'
       },
-      nextDate: 'Feb 19, 2027',
+      nextDate: 'Schedule to be announced',
       dateValue: '2027-02-19',
-      image: '/assets/images/training-facilitator-workshop.jpg',
-      summary: 'Transition from tactical HR administrator to boardroom strategic business partner, aligning talent strategy directly with commercial revenue drivers.',
-      location: 'Banani Executive Campus, Dhaka',
+      image: '/assets/images/hero-slide-1.jpg',
+      summary: 'Transition HR from administrative support to a measurable business partner. Align workforce planning, KPI scorecards, and retention strategies directly to company profitability.',
+      location: 'In-Person (Dhaka) & Live Online',
       language: 'Bilingual',
-      availability: 'Waitlist',
+      availability: 'Open for Registration',
       featured: true,
-      badge: 'Flagship Executive',
-      badgeType: 'green'
+      badge: 'Executive Track',
+      badgeType: 'dark'
     },
 
     // --- 4. Marketing & Sales (3 Courses) ---
     {
       id: 'crs-ms-effective-sales',
-      title: 'Effective Sales Management & Strategic Key Accounts',
+      title: 'Effective Sales Management: Achieve Big Sales Targets',
       slug: 'effective-sales-management',
+      canonicalPath: '/courses/effective-sales-management',
       category: 'Marketing & Sales',
       categorySlug: 'marketing-sales',
       deliveryMode: 'Blended',
       level: 'Senior / Executive',
-      durationHours: 16,
-      duration: '16 Hours • 4 Sessions',
+      durationHours: 8,
+      duration: 'Full-Day Intensive · 8 Hours',
       priceType: 'paid',
-      priceNumber: 14500,
-      price: 'BDT 14,500',
-      priceVat: '+ 15% VAT',
+      priceNumber: 3500,
+      price: 'BDT 3,500',
+      priceVat: 'Incl. VAT',
       trainer: {
-        name: 'Tanvir Ahmed, SPHRi',
-        title: 'Former Head of Commercial Strategy, Leading Multinational',
+        name: 'Tarikul Kamrul',
+        title: 'Sales Leadership & Key Account Strategist',
         avatar: '/assets/images/faculty-trainer-1.jpg'
       },
-      nextDate: 'Jan 16, 2027',
+      nextDate: 'Schedule to be announced',
       dateValue: '2027-01-16',
       image: '/assets/images/hero-slide-2.jpg',
-      summary: 'Master key account prioritization, commercial negotiation psychology, sales pipeline governance, and performance metrics for high-performing sales teams.',
-      location: 'Banani Executive Campus, Dhaka',
+      summary: 'Equip sales leaders and account managers with repeatable territory planning, pipeline velocity metrics, and closing frameworks built specifically for Bangladesh’s competitive B2B and FMCG markets.',
+      location: 'In-Person (Dhaka) & Live Online',
       language: 'Bilingual',
-      availability: 'Few Seats Left',
+      availability: 'Open for Registration',
       featured: true,
-      badge: 'Featured Masterclass',
-      badgeType: 'green'
+      badge: 'Bestseller',
+      badgeType: 'yellow'
     },
     {
       id: 'crs-ms-b2b-negotiation',
@@ -816,31 +819,32 @@ const OpenECDLMockData = {
       id: 'crs-pd-managing-priorities',
       title: 'Managing Priorities & Productivity',
       slug: 'managing-priorities-and-productivity',
+      canonicalPath: '/courses/managing-priorities-productivity',
       category: 'Personal Development Skills',
       categorySlug: 'personal-development-skills',
-      deliveryMode: 'Live Online',
+      deliveryMode: 'Blended',
       level: 'Mid-Level',
-      durationHours: 8,
-      duration: '8 Hours • 2 Sessions',
+      durationHours: 7,
+      duration: 'Full-Day Workshop · 7 Hours',
       priceType: 'paid',
-      priceNumber: 7500,
-      price: 'BDT 7,500',
-      priceVat: '+ 15% VAT',
+      priceNumber: 3500,
+      price: 'BDT 3,500',
+      priceVat: 'Incl. VAT',
       trainer: {
-        name: 'Dr. Shahriar Hossain',
-        title: 'Certified Executive Coach & Organizational Psychologist',
+        name: 'ECDL Executive Faculty',
+        title: 'Productivity & Executive Effectiveness Faculty',
         avatar: '/assets/images/faculty-trainer-4.jpg'
       },
-      nextDate: 'Dec 18, 2026',
+      nextDate: 'Schedule to be announced',
       dateValue: '2026-12-18',
-      image: '/assets/images/hero-slide-1.jpg',
-      summary: 'Practical frameworks to eliminate cognitive overload, manage competing corporate deadlines, delegate strategically, and maintain high team velocity.',
-      location: 'Live Virtual Stream',
+      image: '/assets/images/ecdl-campus-banani.jpg',
+      summary: 'Eliminate workplace burnout and firefighting. Learn practical prioritization frameworks, executive delegation systems, and deep-work rituals for high-output managers.',
+      location: 'In-Person & Live Online',
       language: 'Bilingual',
       availability: 'Open for Registration',
       featured: true,
-      badge: 'Executive Skills',
-      badgeType: 'neutral'
+      badge: 'High Demand',
+      badgeType: 'green'
     },
     {
       id: 'crs-pd-executive-communication',
@@ -1000,31 +1004,32 @@ const OpenECDLMockData = {
       id: 'crs-cm-labour-act-2026',
       title: 'Bangladesh Labour Act 2006 and Its Amendment up to 2026',
       slug: 'bangladesh-labour-act-2006-amendment-2026',
+      canonicalPath: '/courses/bangladesh-labour-act-2026',
       category: 'Compliance Management',
       categorySlug: 'compliance-management',
-      deliveryMode: 'Classroom',
+      deliveryMode: 'Blended',
       level: 'Senior / Executive',
-      durationHours: 16,
-      duration: '16 Hours • 4 Weekend Sessions',
+      durationHours: 12,
+      duration: '2-Day Executive Workshop · 12 Hours',
       priceType: 'paid',
-      priceNumber: 12500,
-      price: 'BDT 12,500',
-      priceVat: '+ 15% VAT',
+      priceNumber: 5000,
+      price: 'BDT 5,000',
+      priceVat: 'Incl. VAT',
       trainer: {
-        name: 'Advocate Rafiqul Islam',
-        title: 'LL.M (DU), Advocate, Supreme Court of Bangladesh',
+        name: 'Jafrul Hasan Sharif',
+        title: 'Labour Law & Industrial Compliance Specialist',
         avatar: '/assets/images/faculty-trainer-2.jpg'
       },
-      nextDate: 'Dec 12, 2026',
+      nextDate: 'Schedule to be announced',
       dateValue: '2026-12-12',
       image: '/assets/images/training-facilitator-workshop.jpg',
-      summary: 'Comprehensive statutory mastery of current amendments, disciplinary inquiry charge-sheet drafting, dispute mediation, trade union protocols, and separation benefits.',
-      location: 'Banani Executive Campus, Dhaka',
+      summary: 'Comprehensive legal walkthrough of the Bangladesh Labour Act 2006 including all statutory updates and amendments up to 2026—vital for HR leaders, compliance officers, and factory management.',
+      location: 'In-Person (Gulshan) & Live Online',
       language: 'Bilingual',
-      availability: 'Few Seats Left',
+      availability: 'Open for Registration',
       featured: true,
-      badge: 'Core Compliance',
-      badgeType: 'yellow'
+      badge: '2026 Updated',
+      badgeType: 'orange'
     },
     {
       id: 'crs-cm-domestic-inquiry',
@@ -1207,6 +1212,37 @@ const OpenECDLMockData = {
       featured: false,
       badge: 'Self-Paced',
       badgeType: 'neutral'
+    },
+    {
+      id: 'crs-bm-pmp-certification',
+      title: 'Project Management Professional (PMP)',
+      slug: 'project-management-professional-pmp',
+      canonicalPath: '/courses/project-management-professional-pmp',
+      category: 'Business & Management',
+      categorySlug: 'business-management',
+      deliveryMode: 'Blended',
+      level: 'Senior / Executive',
+      durationHours: 35,
+      duration: '35 Contact Hours · 5 Weekends',
+      priceType: 'paid',
+      priceNumber: 25000,
+      price: 'BDT 25,000',
+      priceVat: 'Incl. VAT',
+      trainer: {
+        name: 'PMP Certified Lead Trainer',
+        title: 'Enterprise Project Delivery & Agile Governance Practitioner',
+        avatar: '/assets/images/faculty-trainer-1.jpg'
+      },
+      nextDate: 'Schedule to be announced',
+      dateValue: '2027-02-01',
+      image: '/assets/images/hero-slide-3.jpg',
+      summary: 'End-to-end 35 contact hour preparation aligned with the PMI Exam Content Outline covering Predictive, Agile, and Hybrid delivery frameworks, plus mock exam coaching.',
+      location: 'Hybrid Executive Cohort',
+      language: 'English',
+      availability: 'Open for Registration',
+      featured: true,
+      badge: 'Global Cert Prep',
+      badgeType: 'yellow'
     }
   ],
 
@@ -2171,8 +2207,14 @@ const OpenECDLMockData = {
   // ==========================================================================
   getCourseBySlug: function(slug) {
     if (!slug) return null;
-    const cleanSlug = slug.toLowerCase().trim();
-    return this.courses.find(c => c.slug === cleanSlug) || this.courses[0];
+    const cleanSlug = slug.toLowerCase().trim().replace(/\/+$/, '');
+    const aliases = {
+      'bangladesh-labour-act-2026': 'bangladesh-labour-act-2006-amendment-2026',
+      'managing-priorities-productivity': 'managing-priorities-and-productivity',
+      'practical-vat-sd-law-2012': 'corporate-vat-tax-management-act-2012'
+    };
+    const resolved = aliases[cleanSlug] || cleanSlug;
+    return this.courses.find(c => c.slug === resolved || c.canonicalPath === `/courses/${cleanSlug}`) || null;
   },
 
   getCourseById: function(id) {
@@ -2287,45 +2329,18 @@ const OpenECDLMockData = {
           ]
         }
       ],
-      cohorts: [
-        {
-          id: 'cohort-bla-dec-banani',
-          date: 'Dec 12 – 20, 2026',
-          days: 'Fridays & Saturdays (4 Weekend Sessions)',
-          time: '09:30 AM – 01:30 PM',
-          timezone: 'BST (UTC+6)',
-          mode: 'Classroom (Banani Campus)',
-          venue: 'ECDL Executive Training Hall, House 25, Road 04, Banani, Dhaka',
-          trainer: 'Advocate Rafiqul Islam, Supreme Court of Bangladesh',
-          seats: '6 Seats Available',
-          status: 'Few Seats Left'
-        },
-        {
-          id: 'cohort-bla-jan-virtual',
-          date: 'Jan 16 – 24, 2027',
-          days: 'Fridays & Saturdays (4 Weekend Sessions)',
-          time: '02:30 PM – 06:30 PM',
-          timezone: 'BST (UTC+6)',
-          mode: 'Live Interactive Virtual Stream',
-          venue: 'High-Definition Zoom Classroom with Live Q&A and Chat Defense',
-          trainer: 'Advocate Rafiqul Islam, Supreme Court of Bangladesh',
-          seats: '14 Seats Available',
-          status: 'Open for Registration'
-        }
-      ],
+      cohorts: [],
       trainerFull: {
-        name: 'Advocate Rafiqul Islam',
-        title: 'LL.M (DU), Advocate, Supreme Court of Bangladesh',
-        role: 'Senior Lead Legal Faculty',
-        bio: 'Advocate Rafiqul Islam is one of Bangladesh\'s foremost legal authorities on industrial jurisprudence, employment law, and domestic disciplinary inquiries. With over 18 years of active practice before the Labour Court, High Court Division of the Supreme Court, and Labour Appellate Tribunal, he has represented over 120 multinational corporations, export conglomerates, and private commercial banks. He regularly advises leading industry associations and acts as senior legal counsel in high-stakes collective bargaining and factory dispute mediations.',
+        name: 'Jafrul Hasan Sharif',
+        title: 'Labour Law & Industrial Compliance Specialist',
+        role: 'Lead Compliance Faculty',
+        bio: 'Jafrul Hasan Sharif leads ECDL\'s Bangladesh Labour Act 2006 and statutory industrial compliance workshops, advising HR leaders, compliance officers, and factory management across Bangladesh.',
         credentials: [
-          'LL.M & LL.B (Honours), Department of Law, University of Dhaka',
-          'Advocate, Supreme Court of Bangladesh (Bar ID #5482)',
-          'Senior Legal Advisor to Tier-1 RMG Conglomerates & Commercial Banks',
-          'Lead Facilitator for 350+ corporate legal compliance cohorts across Bangladesh'
+          'Bangladesh Labour Act 2006 & 2026 Amendments Specialist',
+          'Disciplinary Inquiry & Statutory HR Compliance Facilitator'
         ],
         avatar: '/assets/images/faculty-trainer-2.jpg',
-        experience: '18+ Years Professional Legal Practice'
+        experience: 'ECDL Compliance Faculty'
       },
       assessmentAndCertification: {
         attendance: 'Minimum 80% active attendance across all 4 sessions is strictly required for certification.',
@@ -2413,33 +2428,18 @@ const OpenECDLMockData = {
           ]
         }
       ],
-      cohorts: [
-        {
-          id: 'cohort-sales-jan-banani',
-          date: 'Jan 16 – 24, 2027',
-          days: 'Saturdays & Sundays (4 Sessions)',
-          time: '09:30 AM – 05:00 PM',
-          timezone: 'BST (UTC+6)',
-          mode: 'Classroom (Banani Executive Campus)',
-          venue: 'ECDL Executive Training Hall, House 25, Road 04, Banani, Dhaka',
-          trainer: 'Tanvir Ahmed, SPHRi',
-          seats: '6 Seats Available',
-          status: 'Few Seats Left'
-        }
-      ],
+      cohorts: [],
       trainerFull: {
-        name: 'Tanvir Ahmed, SPHRi',
-        title: 'Commercial Director & Strategic Negotiation Consultant',
+        name: 'Tarikul Kamrul',
+        title: 'Sales Leadership & Key Account Strategist',
         role: 'Lead Commercial Faculty',
-        bio: 'Tanvir Ahmed is an accomplished commercial strategist with over 16 years of executive sales leadership in leading multinational FMCG, telecommunications, and industrial conglomerates in South Asia. He has architected B2B distribution networks, trained over 2,000 corporate account managers, and led commercial negotiations exceeding USD 40M in enterprise contract value.',
+        bio: 'Tarikul Kamrul leads ECDL\'s Effective Sales Management intensive, equipping sales leaders and account managers with repeatable territory planning, pipeline velocity metrics, and closing frameworks for Bangladesh\'s B2B and FMCG markets.',
         credentials: [
-          'Senior Professional in Human Resources - International (SPHRi, HRCI USA)',
-          'Former Head of Commercial Strategy & Corporate Sales, Leading Multinational',
-          'Certified Executive Coach & Negotiation Masterclass Facilitator',
-          'Faculty advisor to top-tier commercial banks and pharmaceutical corporations'
+          'Key Account Management & Sales Pipeline Governance Facilitator',
+          'ECDL Commercial & Sales Leadership Faculty'
         ],
         avatar: '/assets/images/faculty-trainer-1.jpg',
-        experience: '16+ Years Commercial Executive Experience'
+        experience: 'ECDL Commercial Faculty'
       },
       assessmentAndCertification: {
         attendance: 'Minimum 80% active attendance across all 4 sessions required.',
@@ -2453,7 +2453,263 @@ const OpenECDLMockData = {
       ],
       relatedCourseSlugs: ['high-impact-b2b-negotiation', 'modern-corporate-brand-architecture', 'supervisory-leadership-shopfloor-excellence'],
       lastUpdated: 'January 2026',
-      certificateInfo: 'Verifiable ECDL Executive Certificate with QR authentication & 16 CPD Contact Hours'
+      certificateInfo: 'Verifiable ECDL Executive Certificate with QR authentication & 8 CPD Contact Hours'
+    },
+    'strategic-hrbp-executive-masterclass': {
+      overview: 'Strategic Human Resource Management equips HR leaders, People Partners, and organizational decision-makers to move beyond administrative support into measurable business partnership. This masterclass connects workforce planning, competency-based hiring, Balanced Scorecard KPIs, and compensation benchmarking directly to company profitability and sustainable growth.',
+      whatYouWillLearn: [
+        'Connect HR strategy directly with organizational P&L and commercial growth targets',
+        'Design competency-based hiring, structured onboarding, and succession pipelines',
+        'Implement Balanced Scorecard KPIs and objective performance appraisal calibration',
+        'Benchmark compensation structures and build retention programs for top performers'
+      ],
+      whoShouldAttend: [
+        'HR Managers, HR Business Partners & People Operations Leads',
+        'Talent Acquisition & Organizational Development Specialists',
+        'Department Heads collaborating on workforce planning and performance reviews',
+        'Aspiring HR Leaders preparing for strategic leadership roles'
+      ],
+      curriculum: [
+        {
+          moduleNumber: 'Module 01',
+          title: 'Aligning HR Strategy with Organizational P&L & Growth Goals',
+          duration: '2 Hours',
+          learningActivities: 'Business model mapping & HR value-chain workshop',
+          lessons: [
+            { title: 'Transitioning from administrative HR to Strategic Business Partner', duration: '60 mins', type: 'Lecture & Framework', preview: true },
+            { title: 'Translating revenue and operational targets into workforce priorities', duration: '60 mins', type: 'Case Exercise', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 02',
+          title: 'Competency-Based Hiring, Onboarding & Succession Pipelines',
+          duration: '2 Hours',
+          learningActivities: 'Competency matrix & structured interview lab',
+          lessons: [
+            { title: 'Designing role-specific competency frameworks and selection rubrics', duration: '60 mins', type: 'Workshop', preview: false },
+            { title: 'Structured 90-day onboarding and critical-role succession mapping', duration: '60 mins', type: 'Simulation', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 03',
+          title: 'Balanced Scorecard KPIs & Fair Appraisal Calibration',
+          duration: '2 Hours',
+          learningActivities: 'KPI cascade & calibration committee roleplay',
+          lessons: [
+            { title: 'Cascading corporate Balanced Scorecard goals into departmental KPIs', duration: '60 mins', type: 'Practical Lab', preview: false },
+            { title: 'Running bias-resistant performance calibration reviews', duration: '60 mins', type: 'Case Discussion', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 04',
+          title: 'Compensation Benchmarking & Retention Strategy',
+          duration: '2 Hours',
+          learningActivities: 'Pay-structure & retention diagnostic',
+          lessons: [
+            { title: 'Salary band structuring, market benchmarking, and variable pay design', duration: '60 mins', type: 'Lecture & Toolkit', preview: false },
+            { title: 'Diagnosing attrition drivers and designing targeted retention interventions', duration: '60 mins', type: 'Capstone Action Plan', preview: false }
+          ]
+        }
+      ],
+      faqs: [
+        { q: 'Is this masterclass practical for mid-sized Bangladeshi enterprises as well as MNCs?', a: 'Yes. All templates—including KPI scorecards, competency matrices, and appraisal calibration guides—are adapted for local corporate structures and growing enterprises.' },
+        { q: 'Does the fee include VAT and course materials?', a: 'Yes. The listed BDT 3,500 fee is inclusive of VAT and includes downloadable HR frameworks and your verifiable ECDL certificate.' }
+      ],
+      relatedCourseSlugs: ['bangladesh-labour-act-2006-amendment-2026', 'managing-priorities-and-productivity', 'effective-sales-management'],
+      lastUpdated: 'January 2026',
+      certificateInfo: 'Verifiable ECDL Executive Certificate with QR authentication & 8 CPD Contact Hours'
+    },
+    'managing-priorities-and-productivity': {
+      overview: 'Managing Priorities & Productivity is an intensive workshop built for managers and professionals navigating constant firefighting and competing stakeholder demands. Participants learn practical prioritization frameworks, executive delegation systems, crisp meeting design, and sustainable deep-work routines to increase high-leverage output without burnout.',
+      whatYouWillLearn: [
+        'Apply the Eisenhower Impact Matrix and 80/20 high-leverage task audits',
+        'Run focused 30-minute meetings with explicit decision and action ownership',
+        'Manage competing upward requests from senior stakeholders constructively',
+        'Build sustainable weekly planning and deep-work focus routines'
+      ],
+      whoShouldAttend: [
+        'Team Leaders, Project Managers & Department Supervisors',
+        'Cross-functional Managers handling competing stakeholder priorities',
+        'High-performing Specialists transitioning into people management',
+        'Corporate Executives seeking structured weekly execution rhythms'
+      ],
+      curriculum: [
+        {
+          moduleNumber: 'Module 01',
+          title: 'Eisenhower Impact Matrix & 80/20 High-Leverage Audits',
+          duration: '2 Hours',
+          learningActivities: 'Personal workload audit & priority triage exercise',
+          lessons: [
+            { title: 'Identifying low-leverage busywork vs. strategic high-impact deliverables', duration: '60 mins', type: 'Diagnostic Lab', preview: true },
+            { title: 'Applying the Eisenhower Matrix and 80/20 rule to real weekly backlogs', duration: '60 mins', type: 'Workshop', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 02',
+          title: 'Crisp Meetings & Clear Action Ownership',
+          duration: '1.5 Hours',
+          learningActivities: 'Meeting redesign simulation',
+          lessons: [
+            { title: 'Structuring 30-minute decision meetings with pre-reads and RACI ownership', duration: '45 mins', type: 'Framework', preview: false },
+            { title: 'Eliminating recurring status-meeting bloat across teams', duration: '45 mins', type: 'Practice', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 03',
+          title: 'Managing Competing Upward Requests & Delegation',
+          duration: '2 Hours',
+          learningActivities: 'Stakeholder negotiation & delegation roleplay',
+          lessons: [
+            { title: 'Pushback scripts and trade-off negotiation with senior stakeholders', duration: '60 mins', type: 'Roleplay', preview: false },
+            { title: 'Structured executive delegation without micromanagement', duration: '60 mins', type: 'Case Exercise', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 04',
+          title: 'Sustainable Weekly Planning & Deep-Work Routines',
+          duration: '1.5 Hours',
+          learningActivities: 'Personal 4-week execution blueprint',
+          lessons: [
+            { title: 'Time-blocking calendars for deep analytical work and reactive windows', duration: '45 mins', type: 'Toolkit', preview: false },
+            { title: 'Weekly review rituals to sustain momentum across quarters', duration: '45 mins', type: 'Action Plan', preview: false }
+          ]
+        }
+      ],
+      faqs: [
+        { q: 'Will I leave with a ready-to-use planning system?', a: 'Yes. Every participant builds a personalized weekly cadence, delegation tracker, and meeting charter during the workshop.' },
+        { q: 'Can our entire department enroll together?', a: 'Yes. Organizations can register teams through the Group & Corporate Registration option.' }
+      ],
+      relatedCourseSlugs: ['effective-sales-management', 'strategic-hrbp-executive-masterclass', 'project-management-professional-pmp'],
+      lastUpdated: 'January 2026',
+      certificateInfo: 'Verifiable ECDL Executive Certificate with QR authentication & 7 CPD Contact Hours'
+    },
+    'corporate-vat-tax-management-act-2012': {
+      overview: 'Practical Training on VAT & SD Law 2012 delivers a hands-on operational walkthrough of the Bangladesh Value Added Tax and Supplementary Duty Act 2012. Designed for finance, accounts, supply chain, and tax compliance professionals, the lab covers Mushak-6.1/6.2/6.3/6.6 documentation, VAT Deducted at Source (VDS), input tax credit rebates, and live Mushak-9.1 return preparation.',
+      whatYouWillLearn: [
+        'Execute Mushak-6.1, 6.2, 6.3, and 6.6 documentation workflows accurately',
+        'Apply VAT Deducted at Source (VDS) rules, treasury challans, and exemptions',
+        'Verify input tax rebate eligibility and prevent common audit disallowance pitfalls',
+        'Prepare and review monthly online Mushak-9.1 VAT returns step by step'
+      ],
+      whoShouldAttend: [
+        'Accounts, Finance & Tax Compliance Officers and Managers',
+        'Supply Chain, Procurement & Commercial Billing Teams',
+        'Internal Auditors & Company Secretaries',
+        'Business Owners & SME Finance Leads'
+      ],
+      curriculum: [
+        {
+          moduleNumber: 'Module 01',
+          title: 'Practical Mushak-6.1, 6.2, 6.3 & 6.6 Documentation Workflow',
+          duration: '2 Hours',
+          learningActivities: 'Live Mushak form walkthrough & invoice verification',
+          lessons: [
+            { title: 'Statutory registers: Purchase (6.1), Sales (6.2), and Tax Invoice (6.3)', duration: '60 mins', type: 'Practical Lab', preview: true },
+            { title: 'Issuing VDS Certificates (Mushak-6.6) and reconciling ledger entries', duration: '60 mins', type: 'Case Exercise', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 02',
+          title: 'VAT Deducted at Source (VDS), Treasury Challans & Exemptions',
+          duration: '2 Hours',
+          learningActivities: 'VDS computation & treasury deposit clinic',
+          lessons: [
+            { title: 'Identifying VDS-applicable services, rates, and statutory timelines', duration: '60 mins', type: 'Statutory Review', preview: false },
+            { title: 'A-Challan treasury deposits and vendor reconciliation workflows', duration: '60 mins', type: 'Calculation Lab', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 03',
+          title: 'Input Tax Credit Rebates & Audit Disallowance Pitfalls',
+          duration: '2 Hours',
+          learningActivities: 'Audit file review & rebate checklist',
+          lessons: [
+            { title: 'Legal conditions for claiming input tax credit under Section 46', duration: '60 mins', type: 'Case Analysis', preview: false },
+            { title: 'Avoiding common NBR audit objections and documentation gaps', duration: '60 mins', type: 'Compliance Clinic', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 04',
+          title: 'Step-by-Step Live Walkthrough of Online Mushak-9.1 Filing',
+          duration: '2 Hours',
+          learningActivities: 'End-to-end Mushak-9.1 return preparation',
+          lessons: [
+            { title: 'Mapping sub-forms and adjustments inside the monthly Mushak-9.1 return', duration: '60 mins', type: 'Live Walkthrough', preview: false },
+            { title: 'Pre-submission reconciliation checklist and post-filing record retention', duration: '60 mins', type: 'Q&A Lab', preview: false }
+          ]
+        }
+      ],
+      faqs: [
+        { q: 'Does this lab use current Mushak forms and VDS procedures?', a: 'Yes. All exercises use current NBR-prescribed Mushak formats and practical VDS / Mushak-9.1 return workflows.' },
+        { q: 'Is the BDT 3,000 fee inclusive of VAT?', a: 'Yes. The listed fee is inclusive of VAT, with a Mushak-6.3 tax invoice available for corporate participants.' }
+      ],
+      relatedCourseSlugs: ['bangladesh-labour-act-2006-amendment-2026', 'strategic-hrbp-executive-masterclass', 'project-management-professional-pmp'],
+      lastUpdated: 'January 2026',
+      certificateInfo: 'Verifiable ECDL Executive Certificate with QR authentication & 8 CPD Contact Hours'
+    },
+    'project-management-professional-pmp': {
+      overview: 'Project Management Professional (PMP) is an intensive 35 contact hour preparation program structured around the PMI Exam Content Outline across People, Process, and Business Environment domains. Designed for practicing project managers, engineering leads, IT delivery managers, and PMO professionals, it integrates Predictive, Agile, and Hybrid lifecycles with structured mock exam coaching.',
+      whatYouWillLearn: [
+        'Lead cross-functional teams, manage stakeholders, and resolve conflicts (People Domain)',
+        'Control scope, schedule, earned value cost, and project risk (Process Domain)',
+        'Execute Agile and Hybrid lifecycles, Scrum artifacts, and velocity planning',
+        'Complete full-length simulated PMP mock exams and PMI application guidance'
+      ],
+      whoShouldAttend: [
+        'Project Managers, Program Leads & PMO Specialists',
+        'IT, Software, Telecom & Engineering Delivery Managers',
+        'Operations, Construction & Infrastructure Project Leads',
+        'Professionals preparing to meet the 35 contact hour requirement for PMP'
+      ],
+      curriculum: [
+        {
+          moduleNumber: 'Module 01',
+          title: 'People Domain: Leading Cross-Functional Teams & Conflict Resolution',
+          duration: '8 Hours',
+          learningActivities: 'Leadership scenarios & stakeholder engagement mapping',
+          lessons: [
+            { title: 'Servant leadership, team chartering, and emotional intelligence in delivery', duration: '120 mins', type: 'Lecture & Scenarios', preview: true },
+            { title: 'Conflict management, negotiation, and virtual team collaboration', duration: '120 mins', type: 'Case Workshop', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 02',
+          title: 'Process Domain: Scope, Schedule, Earned Value & Risk Control',
+          duration: '10 Hours',
+          learningActivities: 'Critical path & EVM calculation labs',
+          lessons: [
+            { title: 'WBS decomposition, critical path scheduling, and baseline governance', duration: '150 mins', type: 'Technical Lab', preview: false },
+            { title: 'Earned Value Management (CPI, SPI, EAC) and quantitative risk response', duration: '150 mins', type: 'Calculation Clinic', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 03',
+          title: 'Agile & Hybrid Lifecycles, Scrum Artifacts & Velocity Planning',
+          duration: '9 Hours',
+          learningActivities: 'Sprint planning & hybrid tailoring simulation',
+          lessons: [
+            { title: 'Adaptive frameworks, backlog refinement, and empirical process control', duration: '135 mins', type: 'Simulation', preview: false },
+            { title: 'Tailoring Hybrid delivery models for enterprise governance environments', duration: '135 mins', type: 'Case Study', preview: false }
+          ]
+        },
+        {
+          moduleNumber: 'Module 04',
+          title: 'Full-Length Simulated PMP Mock Exams & Application Review',
+          duration: '8 Hours',
+          learningActivities: 'Timed situational exam walkthroughs & PMI application audit',
+          lessons: [
+            { title: 'Deconstructing situational exam questions across People, Process & Business Environment', duration: '120 mins', type: 'Mock Review', preview: false },
+            { title: 'PMI exam application structuring and readiness diagnostic feedback', duration: '120 mins', type: 'Coaching', preview: false }
+          ]
+        }
+      ],
+      faqs: [
+        { q: 'Does this course provide the 35 contact hours needed for the PMP application?', a: 'Yes. Upon completing the 5-weekend program, participants receive an ECDL certificate documenting 35 contact hours of formal project management education.' },
+        { q: 'Are Agile and Hybrid topics included alongside Predictive project management?', a: 'Yes. Both Predictive and Agile/Hybrid delivery approaches are covered in alignment with the current PMI Exam Content Outline.' }
+      ],
+      relatedCourseSlugs: ['managing-priorities-and-productivity', 'strategic-hrbp-executive-masterclass', 'effective-sales-management'],
+      lastUpdated: 'January 2026',
+      certificateInfo: 'Verifiable ECDL Executive Certificate documenting 35 Contact Hours'
     }
   };
 

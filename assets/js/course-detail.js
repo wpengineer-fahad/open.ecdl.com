@@ -42,7 +42,33 @@
   const course = data.getCourseBySlug(slug);
 
   if (!course) {
-    console.error('Course not found for slug:', slug);
+    document.title = 'Course Not Found — Open ECDL | Enroute Center for Development';
+    const headerTitle = document.getElementById('cd-header-title');
+    const headerLead = document.getElementById('cd-header-lead');
+    const headerCategory = document.getElementById('cd-header-category');
+    if (headerCategory) headerCategory.textContent = '404 — Course Not Found';
+    if (headerTitle) headerTitle.textContent = 'Requested Training Programme Not Found';
+    if (headerLead) {
+      headerLead.innerHTML = 'The course link you visited (<code style="background:rgba(255,255,255,0.12);padding:2px 6px;border-radius:4px;">' + escapeHtml(slug) + '</code>) does not match an active Open ECDL programme.';
+    }
+    const metaGrid = document.querySelector('.ecdl-course-header__meta-grid');
+    if (metaGrid) metaGrid.style.display = 'none';
+    const mainLayout = document.querySelector('.ecdl-detail-layout');
+    if (mainLayout) {
+      mainLayout.innerHTML = `
+        <div style="grid-column: 1 / -1; background:#FFFFFF; border:1px solid #E5E7EB; border-radius:16px; padding:48px 24px; text-align:center; max-width:680px; margin:24px auto;">
+          <p style="font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#1B4D3E; margin:0 0 8px;">HTTP 404 — Route Not Found</p>
+          <h2 style="font-family:'Playfair Display',Georgia,serif; font-size:28px; color:#123B30; margin:0 0 12px;">We couldn't find that course page</h2>
+          <p style="color:#4B5563; line-height:1.6; margin:0 0 24px;">Browse our complete training catalog or return to the homepage to explore our executive masterclasses.</p>
+          <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+            <a href="/courses" class="ecdl-btn ecdl-btn--primary" style="text-decoration:none;">Browse All Courses</a>
+            <a href="/" class="ecdl-btn ecdl-btn--secondary" style="text-decoration:none;">Back to Homepage</a>
+          </div>
+        </div>
+      `;
+    }
+    const mobileBar = document.querySelector('.ecdl-mobile-sticky-bar');
+    if (mobileBar) mobileBar.style.display = 'none';
     return;
   }
 
@@ -350,12 +376,12 @@
             <div class="ecdl-course-card__body">
               <span class="ecdl-course-card__category">${rc.category}</span>
               <h4 class="ecdl-course-card__title">
-                <a href="/courses/${rc.slug}">${rc.title}</a>
+                <a href="${rc.canonicalPath || ('/courses/' + rc.slug)}">${rc.title}</a>
               </h4>
               <p class="ecdl-course-card__desc">${rc.summary}</p>
               <div class="ecdl-course-card__footer">
                 <span class="ecdl-course-card__price">${rc.price}</span>
-                <a href="/courses/${rc.slug}" class="ecdl-btn ecdl-btn--primary ecdl-btn--sm">View Details →</a>
+                <a href="${rc.canonicalPath || ('/courses/' + rc.slug)}" class="ecdl-btn ecdl-btn--primary ecdl-btn--sm">View Details →</a>
               </div>
             </div>
           </article>
@@ -389,6 +415,7 @@
     if (feeTax) {
       if (isFree) feeTax.textContent = 'Complimentary Corporate Knowledge Session';
       else if (isCorp) feeTax.textContent = 'Customized Enterprise In-House Proposal';
+      else if (course.priceVat === 'Incl. VAT') feeTax.textContent = 'VAT Inclusive • Mushak Form 6.3 Tax Invoice Included';
       else feeTax.textContent = `${course.priceVat} • Mushak Form 6.3 Tax Invoice Included`;
     }
 
@@ -406,6 +433,19 @@
             <div>
               <strong>Instant Digital Academy Access</strong><br>
               <span style="font-size: var(--font-small); color:var(--color-text-secondary);">Start immediately upon enrollment. Access video lectures, downloadable datasets, and terminal labs 24/7.</span>
+            </div>
+          </div>
+        `;
+      } else if (course.nextDate === 'Schedule to be announced' || !course.cohorts || course.cohorts.length === 0) {
+        cohortWrap.innerHTML = `
+          <div class="ecdl-cohort-selector__title">
+            <span>Next Cohort</span>
+            <span class="ecdl-badge ecdl-badge--green">Registration Open</span>
+          </div>
+          <div class="ecdl-self-paced-notice">
+            <div>
+              <strong>Schedule to be announced</strong><br>
+              <span style="font-size: var(--font-small); color:var(--color-text-secondary);">Register now to reserve your seat and receive cohort date confirmation for ${escapeHtml(course.location || 'Dhaka & Live Online')}.</span>
             </div>
           </div>
         `;
